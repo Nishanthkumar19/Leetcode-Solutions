@@ -3,13 +3,11 @@ class Solution {
         if(x<0){
             return false;
         }
-        int org=x;
-        long rev=0;
-        while(x>0){
-            int digit=x%10;
-            rev=rev*10+digit;
-            x/=10;
+        String s= String.valueOf(x);
+        String rev="";
+        for(int i=s.length()-1;i>=0;i--){
+            rev+=s.charAt(i);
         }
-        return org==rev;
+        return s.equals(rev);
     }
 }
