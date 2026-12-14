@@ -6,13 +6,13 @@ class Solution {
                 return false;
             }
             set.add(n);
-            int sum=0;
+            int s=0;
             while(n>0){
                 int digit=n%10;
-                sum+=digit*digit;
+                s+=digit*digit;
                 n/=10;
             }
-            n=sum;
+            n=s;
         }
         return true;
     }
